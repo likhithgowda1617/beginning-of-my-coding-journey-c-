@@ -52,6 +52,8 @@ My first Git repository tracking my foundational coding practice in **C**.
 | `operations_array_using_pointers.c` | Reading and reversing an array in-place using pointer arithmetic |
 | `usage_strings_in_pointers.c` | Populating `a`–`z` in a `char` array and printing via pointers |
 | `learning_structures.c` | Defining and displaying `struct student_info` records |
+| `array_of_structures.c` | Array of structures: |
+| `pointers_to_structurs.c` | Pointers to structurs program using structures, pointers |
 
 ## 🛠️ Environment
 - **Language:** C
